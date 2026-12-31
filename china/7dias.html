@@ -1,113 +1,728 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VOYAGE · CHINA 2027 · 7 días</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 512 512%22%3E %3Cdefs%3E %3ClinearGradient id=%22bg%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E %3Cstop offset=%220%22 stop-color=%22#e0a92b%22/%3E%3Cstop offset=%221%22 stop-color=%22#9c5b2b%22/%3E %3C/linearGradient%3E %3C/defs%3E %3Crect width=%22512%22 height=%22512%22 rx=%22112%22 fill=%22url(#bg)%22/%3E %3Crect x=%2286%22 y=%22108%22 width=%22340%22 height=%22316%22 rx=%2234%22 fill=%22#fffaf2%22/%3E %3Crect x=%2286%22 y=%22108%22 width=%22340%22 height=%2286%22 rx=%2234%22 fill=%22#b42318%22/%3E %3Crect x=%2286%22 y=%22160%22 width=%22340%22 height=%2234%22 fill=%22#b42318%22/%3E %3Cg fill=%22#fffaf2%22%3E %3Crect x=%22150%22 y=%2270%22 width=%2234%22 height=%2290%22 rx=%2217%22/%3E %3Crect x=%22328%22 y=%2270%22 width=%2234%22 height=%2290%22 rx=%2217%22/%3E %3C/g%3E %3Cg fill=%22#b42318%22%3E%3Crect x=%22158%22 y=%2282%22 width=%2218%22 height=%2270%22 rx=%229%22/%3E%3Crect x=%22336%22 y=%2282%22 width=%2218%22 height=%2270%22 rx=%229%22/%3E%3C/g%3E %3Ctext x=%22256%22 y=%22372%22 text-anchor=%22middle%22 font-family=%22Segoe UI, Helvetica, Arial, sans-serif%22 font-weight=%22800%22 font-size=%22200%22 fill=%22#1f2933%22%3E7%3C/text%3E %3Cg fill=%22#c9bfae%22%3E%3Ccircle cx=%22150%22 cy=%22392%22 r=%229%22/%3E%3Ccircle cx=%22256%22 cy=%22392%22 r=%229%22 fill=%22#b42318%22/%3E%3Ccircle cx=%22362%22 cy=%22392%22 r=%229%22/%3E%3C/g%3E %3C/svg%3E">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/7dias-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/7dias-180.png">
-<link rel="manifest" href="icons/manifest-7dias.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/7dias-32.png"><link rel="apple-touch-icon" sizes="180x180" href="icons/7dias-180.png"><link rel="manifest" href="icons/manifest-7dias.webmanifest">
 <meta name="theme-color" content="#9c5b2b">
-<meta name="application-name" content="7 DÍAS">
-<meta name="apple-mobile-web-app-title" content="7 DÍAS">
 <style>
-:root{--bg:#f7f4ee;--paper:#fffaf2;--ink:#1f2933;--line:#d9cdbb;--accent:#315f72;--accent2:#8a5a44}
-*{box-sizing:border-box}
-html{font-size:17px}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;-webkit-text-size-adjust:100%}
-header{background:linear-gradient(135deg,#173b4a 0%,#315f72 55%,#8a5a44 100%);color:#fff;padding:20px 14px 16px}
-h1{font-size:24px;margin:0 0 4px;font-weight:800;letter-spacing:-.02em}
-.voy-brand{letter-spacing:.16em}
-.voy-dest{font-weight:800;opacity:.96}
-.voy-sub{font-size:16px;font-weight:600;opacity:.92}
-.voy-ver{margin:2px 0 2px;font-size:14px;font-weight:700;opacity:.92}
-.voy-avance{margin:0 0 6px;font-size:14px;font-weight:800;color:#7ff0a4}
-.voy-avance:empty{display:none}
-.sub{font-size:14px;opacity:.92;margin:0}
-main{padding:10px 10px 40px;max-width:760px;margin:0 auto}
-.day-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 12px;margin:12px 0;box-shadow:0 4px 12px rgba(31,41,51,.06);overflow-wrap:break-word}
-.day-head{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--accent2);padding-bottom:6px;margin-bottom:8px;flex-wrap:wrap}
-.day-head .n{background:var(--accent);color:#fff;border-radius:999px;padding:4px 12px;font-weight:800;font-size:15px;white-space:nowrap}
-.day-head .f{font-weight:700;color:#254d5e;font-size:17px}
-.day-card h3{font-size:19px;margin:4px 0 8px;color:#254d5e}
-.day-card p{margin:8px 0}
-.day-card table{display:block;overflow-x:auto;font-size:13px;border-collapse:collapse}
-.day-card td,.day-card th{border:1px solid var(--line);padding:4px 7px}
-.hotel{background:#eef4f7;border-radius:8px;padding:8px 10px}
-.transport,.visit-time{color:#5b6470;font-size:14.5px}
-.deadlink{color:#8a5a44;border-bottom:1px dotted #8a5a44}
-a{color:#225c74}
-.hoy .day-head .n{background:var(--accent2)}
-.hoy{border:2px solid var(--accent2)}
-.badge-hoy{background:var(--accent2);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:800}
-.aviso{background:#fff8ec;border-left:5px solid #9f6b15;border-radius:8px;padding:10px 12px;font-size:14px;margin:10px 0}
-footer{color:#5b6470;font-size:12.5px;text-align:center;padding:18px 10px 30px}
-#vacio{display:none;text-align:center;padding:40px 10px;color:#5b6470}
-</style>
-</head>
-<body>
-<header>
-<h1><span class="voy-brand">VOYAGE</span> · <span class="voy-dest">CHINA 2027</span><br><span class="voy-sub">🧭 próximos 7 días</span></h1>
-<p class="voy-ver">V. 0.03 (12/30/2026 23:21 ET)</p>
+    :root{
+      --bg:#f7f4ee;
+      --paper:#fffaf2;
+      --ink:#1f2933;
+      --muted:#5b6470;
+      --line:#d9cdbb;
+      --accent:#315f72;
+      --accent2:#8a5a44;
+      --soft:#e9f0f2;
+      --ok:#2f6f4e;
+      --warn:#9f6b15;
+      --bad:#b42318;
+      --badSoft:#ffe7e4;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--ink);
+      line-height:1.55;
+    }
+
+    header{
+      background:linear-gradient(135deg,#173b4a 0%,#315f72 55%,#8a5a44 100%);
+      color:#fff;
+      padding:48px 28px 34px;
+    }
+
+    .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+    header .wrap{padding:0}
+
+    h1{
+      font-size:40px;
+      line-height:1.05;
+      margin:0 0 12px;
+      font-weight:800;
+      letter-spacing:-.02em;
+    }
+    h1.voy{margin:0 0 6px}
+    .voy-brand{letter-spacing:.16em;font-size:1.05em}
+    .voy-dest{font-size:.66em;font-weight:800;letter-spacing:.02em;opacity:.96}
+    .voy-ver{margin:0 0 4px;font-size:17px;font-weight:700;opacity:.92}
+    .voy-stamp{font-weight:500;opacity:.85;font-size:15px}
+    .voy-avance{margin:0 0 14px;font-size:16px;font-weight:800;color:#7ff0a4;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+    .voy-avance:empty{display:none}
+    .km-table td,.km-table th,.monedas-table td,.monedas-table th{font-size:13.5px;padding:6px 8px}
+    .km-table tr.km-today td{background:#fff3b0;font-weight:700}
+    .table-wrap{overflow-x:auto}
+
+    h2{
+      font-size:28px;
+      margin:34px 0 14px;
+      line-height:1.18;
+      color:#173b4a;
+    }
+
+    h3{font-size:20px;margin:0 0 8px;color:#254d5e}
+    h4{margin:0 0 4px;color:#254d5e}
+    p{margin:8px 0 12px}
+    a{color:#225c74;text-decoration:none;border-bottom:1px solid rgba(34,92,116,.25)}
+
+    .subtitle{
+      font-size:18px;
+      max-width:980px;
+      opacity:.94;
+      margin:0 0 20px;
+    }
+
+    .meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:18px;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:6px;
+      border-radius:999px;
+      padding:7px 12px;
+      background:rgba(255,255,255,.14);
+      border:1px solid rgba(255,255,255,.28);
+      font-size:14px;
+    }
+
+    .pill.red{
+      background:rgba(255,231,228,.18);
+      border-color:rgba(255,255,255,.45);
+    }
+
+    nav{
+      background:#fff;
+      border-bottom:1px solid var(--line);
+      position:sticky;
+      top:0;
+      z-index:20;
+    }
+
+    nav .wrap{
+      display:flex;
+      gap:12px;
+      overflow:auto;
+      white-space:nowrap;
+      padding-top:10px;
+      padding-bottom:10px;
+    }
+
+    nav a{
+      font-size:14px;
+      border:0;
+      background:#f1eadf;
+      padding:7px 10px;
+      border-radius:999px;
+      color:#254d5e;
+    }
+
+    section{padding:18px 0}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(12,1fr);
+      gap:18px;
+    }
+
+    .panel{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:18px;
+      box-shadow:0 5px 16px rgba(31,41,51,.05);
+    }
+
+    .span-4{grid-column:span 4}
+    .span-5{grid-column:span 5}
+    .span-6{grid-column:span 6}
+    .span-7{grid-column:span 7}
+    .span-8{grid-column:span 8}
+    .span-12{grid-column:span 12}
+
+    .callout{
+      border-left:5px solid var(--accent);
+      background:#eef5f6;
+      padding:14px 16px;
+      border-radius:12px;
+      margin:12px 0;
+    }
+
+    .warning{border-left-color:var(--warn);background:#fff5df}
+    .good{border-left-color:var(--ok);background:#eef8f1}
+    .red-note{border-left-color:var(--bad);background:var(--badSoft)}
+
+    #map{
+      height:650px;
+      border-radius:18px;
+      border:1px solid var(--line);
+      overflow:hidden;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:14px;
+      overflow:hidden;
+    }
+
+    th,td{
+      padding:10px 11px;
+      border-bottom:1px solid #eadfce;
+      vertical-align:top;
+      text-align:left;
+      font-size:14px;
+    }
+
+    th{background:#f0e7d8;color:#173b4a}
+    tr:last-child td{border-bottom:0}
+
+    .day-card{
+      display:grid;
+      grid-template-columns:82px 1fr;
+      gap:16px;
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:14px;
+      margin:12px 0;
+    }
+
+    .day-num{
+      background:#315f72;
+      color:#fff;
+      border-radius:14px;
+      padding:10px;
+      text-align:center;
+      font-weight:800;
+      height:max-content;
+    }
+
+    .transport{
+      color:#384b55;
+      background:#f4efe7;
+      padding:9px 10px;
+      border-radius:10px;
+      margin-top:8px;
+    }
+
+    .visit-time{
+      background:#eef8f1;
+      border-left:4px solid var(--ok);
+      padding:8px 10px;
+      border-radius:10px;
+      color:#263f30;
+      margin-top:8px;
+    }
+
+    .small-note{color:var(--muted);font-size:13px}
+    ul{margin-top:8px;padding-left:22px}
+    li{margin:6px 0}
+
+    .tag{
+      display:inline-block;
+      background:#e9f0f2;
+      color:#254d5e;
+      border-radius:999px;
+      padding:4px 8px;
+      font-size:12px;
+      font-weight:700;
+      margin:2px;
+    }
+
+    .tag.red{background:var(--badSoft);color:var(--bad)}
+    .overnight-text,.overnight-cell{color:var(--bad);font-weight:800}
+
+    .route-numbered{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:12px 0 6px;
+    }
+
+    .route-chip{
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:6px 10px;
+      font-size:13px;
+      color:#254d5e;
+    }
+
+    .route-chip b{
+      display:inline-grid;
+      place-items:center;
+      min-width:24px;
+      height:24px;
+      border-radius:50%;
+      background:#315f72;
+      color:#fff;
+      font-size:12px;
+      line-height:1;
+    }
+
+    .route-chip em{
+      font-style:normal;
+      color:#6b7280;
+      font-size:11px;
+      margin-left:2px;
+    }
+
+    .route-chip.sleep{
+      border:2px solid var(--bad);
+      background:var(--badSoft);
+      color:#7a1b14;
+      font-weight:700;
+    }
+
+    .route-chip.sleep b{background:var(--bad)}
+    .route-chip.sleep em{color:#7a1b14;font-weight:800}
+
+    .legend{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin:10px 0 0;
+    }
+
+    .legend-item{
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:6px 10px;
+      font-size:13px;
+    }
+
+    .dot{width:14px;height:14px;border-radius:50%;display:inline-block}
+    .dot.red{background:var(--bad)}
+    .dot.blue{background:#315f72}
+
+    .numbered-marker{
+      color:#fff;
+      border:2px solid #fff;
+      border-radius:50%;
+      width:30px;
+      height:30px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:800;
+      font-size:12px;
+      box-shadow:0 2px 8px rgba(0,0,0,.35);
+    }
+
+    .numbered-marker.sleep{background:var(--bad)}
+    .numbered-marker.visit{background:#315f72}
+
+    .muted{color:var(--muted)}
+
+    .rec-card{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-left:5px solid var(--accent2);
+      border-radius:14px;
+      padding:16px;
+      margin:0 0 16px;
+    }
+
+    .rec-card h3{color:#7a3f28}
+    .rec-card .rec-meta{font-size:12px;color:var(--muted);margin:0 0 8px}
+
+    .print-actions{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:18px;
+    }
+
+    .pdf-btn{
+      border:0;
+      border-radius:999px;
+      background:#fff;
+      color:#173b4a;
+      font-weight:800;
+      padding:10px 16px;
+      cursor:pointer;
+      box-shadow:0 4px 12px rgba(0,0,0,.18);
+      font-size:14px;
+    }
+
+    .pdf-btn:hover{filter:brightness(.96)}
+
+    footer{
+      padding:28px 0 48px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    @media(max-width:800px){
+      h1{font-size:32px}
+      .grid{display:block}
+      .panel{margin:0 0 16px}
+      #map{height:500px}
+      .day-card{grid-template-columns:1fr}
+    }
+
+    @media print{
+      @page{size:Letter portrait;margin:.45in}
+      html,body{background:#fff!important;color:#111;font-size:9.6pt;line-height:1.24}
+      .wrap{max-width:none!important;padding:0!important}
+      header{background:#fff!important;color:#111!important;padding:0 0 8pt!important;border-bottom:1pt solid #bbb}
+      header h1{font-size:18pt;line-height:1.05;margin:0 0 4pt;color:#111!important}
+      .subtitle{font-size:9pt;max-width:none;margin:0 0 5pt;opacity:1;color:#111!important}
+      .meta{gap:4pt;margin-top:5pt}
+      .pill{font-size:7.8pt;padding:2pt 5pt;background:#fff!important;color:#111!important;border:.5pt solid #bbb}
+      nav,#map,.legend,#mapa .muted,.no-print{display:none!important}
+      section{padding:5pt 0!important}
+      h2{font-size:13.5pt;margin:9pt 0 4pt;color:#111;break-after:avoid}
+      h3{font-size:10.8pt;margin:0 0 3pt;color:#111}
+      p{margin:2pt 0 4pt}
+      .grid{display:block!important}
+      .panel,.day-card,table,.rec-card{box-shadow:none!important;background:#fff!important;border:.75pt solid #ccc!important;border-radius:4pt!important}
+      .panel,.rec-card{padding:6pt;margin:0 0 6pt;break-inside:avoid}
+      .callout{border-left:3pt solid #777!important;background:#fff!important;padding:5pt;margin:5pt 0;border-radius:3pt;break-inside:avoid}
+      .day-card{display:grid;grid-template-columns:38pt 1fr;gap:6pt;padding:6pt;margin:5pt 0;break-inside:avoid;page-break-inside:avoid}
+      .day-num{background:#333!important;color:#fff!important;border-radius:3pt;padding:5pt;font-size:8.8pt;height:auto}
+      .transport,.visit-time{background:#fff!important;border:.5pt solid #ddd!important;border-left:2pt solid #777!important;padding:3pt 4pt;border-radius:3pt;font-size:8.6pt;color:#111!important}
+      th,td{font-size:7.8pt;padding:3.2pt 4pt;line-height:1.14;border-bottom:.5pt solid #ddd}
+      th{background:#eee!important;color:#111!important}
+      .route-chip{font-size:7.2pt;padding:1.8pt 4pt;border-radius:9pt;background:#fff!important;color:#111!important;border:.5pt solid #bbb!important}
+      .route-chip b{min-width:13pt;height:13pt;font-size:7pt;background:#555!important;color:#fff!important}
+      .tag{font-size:7.2pt;padding:1pt 3pt}
+      footer{padding:8pt 0 0;font-size:8pt;color:#333}
+      a{border-bottom:0;color:#111;text-decoration:none}
+    }
+  </style>
+<style>.t-en{display:none}.lt-en{display:none}body.lang-en .t-es{display:none}body.lang-en .t-en{display:block}body.lang-en .lt-es{display:none}body.lang-en .lt-en{display:inline}.d7{display:none}.d7.on{display:block}header{background:linear-gradient(135deg,#9c5b2b 0%,#8a5a44 45%,#173b4a 100%)}.sub{font-size:16px;opacity:.95;margin:0}.lk{color:#fff;border-bottom:1px solid rgba(255,255,255,.6)}</style>
+</head><body>
+<header><div class="wrap">
+<h1 class="voy"><span class="voy-brand">VOYAGE</span><br><span class="voy-dest">CHINA 2027 · <span class="lt-es">próximos 7 días</span><span class="lt-en">next 7 days</span></span></h1>
+<p class="voy-ver">V. 0.14 (12/30/2026 23:32 ET)</p>
 <p class="voy-avance" id="voy-avance"></p>
-<p style="margin:12px 0 0;background:#b42318;color:#fff;padding:12px 14px;border-radius:10px;font-size:15px;line-height:1.45;border:2px solid #fff">⚠ <b>V. 0.03 (30 dic 2026) — AVISO:</b> lo que sigue abajo es la ruta del 10 de diciembre (6 bases, con agencia, con Chengdu y Yangshuo) y <b>quedó superado</b>. La ruta vigente es la del Informe de decisiones v0.9 del 30 de diciembre: <b>9 ciudades</b> (Guangzhou 2 → Shenzhen 3 → Guilin 2 → Fenghuang 2 → Zhangjiajie 4 → Xi'an 3 → Beijing 5 → Suzhou 2 → Shanghai 5), <b>sin agencia</b>, 1 habitación para los 3, nueve hoteles elegidos y <b>nada reservado</b>. El plan vigente, día por día, está en <a href="libro.html" style="color:#fff;font-weight:800">📖 el libro día por día</a>. Las 22 secciones de este documento todavía no se actualizaron.</p>
-<p class="sub" id="rango">…</p>
-</header>
-<main>
-<div class="aviso"><a href="#guias" style="float:right;font-weight:700;text-decoration:none">📘 GUÍAS ↓</a>Esta página se recorta sola: siempre muestra <b>hoy y los 7 días que siguen</b> del itinerario (1 – 29 mar 2027). Antes del viaje muestra los primeros 8 días. Contenido: <b>CHN27 v0.03</b> (12/30/2026 23:21 ET) — las fichas se regeneran desde el documento madre en cada versión.</div>
-<div id="dias"></div>
-<div id="vacio">No hay días del itinerario en la ventana de hoy + 7.</div>
-<div class="aviso" id="guias" style="margin-top:14px"><b>📘 Guías del día (PDF)</b> — estación o aeropuerto, horarios, hotel en chino y comprobantes; se abren en el celular.<ul style="margin:6px 0 0 18px;padding:0"><li>Una guía por cada día de traslado — <span class="deadlink">⏳ tras el lote de hoteles</span></li></ul></div>
-</main>
-<footer>VOYAGE · CHINA 2027 · edición «próximos 7 días» sobre CHN27 v0.02 · 3 adultos</footer>
+<p class="sub" id="rango"></p>
+<p style="margin:12px 0 0"><a class="lk" href="index.html">← VOYAGE</a> · <a class="lk" href="libro.html">📖 <span class="lt-es">Libro día por día</span><span class="lt-en">Day-by-day book</span></a> · <a class="lk" href="#" id="lg">ES · EN</a></p>
+</div></header>
+<main class="wrap"><section>
+<div class="callout" id="nota"></div>
+<div class="t-es"><div class="d7" data-d="1"><article class="day-card"><div class="day-num">Día 1<small>lun 1 mar</small></div><div>
+ <h3>✈ Llegada a Guangzhou (~04:00) · descanso</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Guangzhou</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Llegada de madrugada desde Tashkent. Hotel, desayuno y día de descanso, sin visitas. Llegada al hotel alrededor de las 6:30. Falta preguntarle al hotel (Argyle Waifiden) si entrega la habitación temprano o si hay que reservar también la noche del domingo 28 de febrero.</p>
+ <p class="transport">Aeropuerto → hotel: 34–39 km. Van con chofer de 7 plazas, referencia US$ 79 (CantonRide); de 9 plazas, US$ 109. Sin reservar.</p>
+</div></article></div><div class="d7" data-d="2"><article class="day-card"><div class="day-num">Día 2<small>mar 2 mar</small></div><div>
+ <h3>Guangzhou · día tranquilo, courier y crucero por el río Perla</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Guangzhou</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Día tranquilo. Salen por courier las 4 valijas grandes al hotel de Beijing; desde acá se viaja con equipaje de mano. A la noche, crucero por el río Perla.</p>
+ <p class="transport">SF Express: CNY 150–310 por valija (estimado). Falta que el hotel de Beijing confirme que las guarda hasta el 17.</p>
+</div></article></div><div class="d7" data-d="3"><article class="day-card"><div class="day-num">Día 3<small>mié 3 mar</small></div><div>
+ <h3>🚄 Guangzhou → Shenzhen · llegada y descanso</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shenzhen</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Traslado corto e instalación en Futian, la zona céntrica recomendada.</p>
+ <p class="transport">Tren en 1.ª, ~US$ 48 los tres: estación Guangzhou Este (广州东站) → estación Futian (福田站), o auto con chofer de 7 plazas, US$ 179. 133 km.</p>
+</div></article></div><div class="d7" data-d="4"><article class="day-card"><div class="day-num">Día 4<small>jue 4 mar</small></div><div>
+ <h3>Shenzhen · robots en Galaxy WORLD y tienda DJI</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shenzhen</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Robots en Galaxy WORLD (星河WORLD, Longgang, metro línea 10, Yabao), que abre a las 10:00. Descanso y, a la tarde, DJI en OCT Harbour (10:00–22:00).</p>
+ <p class="transport">Taxi o metro. Entrada a los robots: CNY 49 la básica, CNY 568 la completa. Horario de los shows, a confirmar en febrero.</p>
+</div></article></div><div class="d7" data-d="5"><article class="day-card"><div class="day-num">Día 5<small>vie 5 mar</small></div><div>
+ <h3>Shenzhen · mañana libre y Huaqiangbei</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shenzhen</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Mañana libre. De 14:00 a 17:30, Huaqiangbei, para ver las novedades de electrónica.</p>
+ <p class="transport">Taxi o metro dentro de la ciudad.</p>
+</div></article></div><div class="d7" data-d="6"><article class="day-card"><div class="day-num">Día 6<small>sáb 6 mar</small></div><div>
+ <h3>🚄 Shenzhen → Guilin (T2904, 11:46)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Guilin</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>Llegada a la tarde. Opcional: caminata corta por la costanera del río Li, unos 2 km ida y vuelta.</p>
+ <p class="transport">Tren T2904, Shenzhen Norte (深圳北站) 11:46 → Guilin Norte (桂林北站) 14:40, 1.ª CNY 439,50 por persona (~US$ 198 los tres). Venta: abre el 20 feb.</p>
+</div></article></div><div class="d7" data-d="7"><article class="day-card"><div class="day-num">Día 7<small>dom 7 mar</small></div><div>
+ <h3>Guilin · crucero 4★ por el río Li (10:00)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Guilin</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Crucero 4★ hasta Yangshuo, con almuerzo. A la noche, opcional, caminata corta a las Pagodas del Sol y la Luna. Plan B propuesto si el río está bajo: día en auto a Xingping, sin balsas.</p>
+ <p class="transport">Salida del hotel 8:15 → muelle Zhujiang, 22,4 km. CNY 360 por persona. Vuelta desde Yangshuo con chofer (66 km), a contratar. Confirmar horario y nivel del río a fines de febrero.</p>
+</div></article></div><div class="d7" data-d="8"><article class="day-card"><div class="day-num">Día 8<small>lun 8 mar</small></div><div>
+ <h3>🚗 Guilin → Fenghuang (auto con chofer)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Fenghuang</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>Salida 9:00, almuerzo y descanso a mitad de ruta, llegada alrededor de las 15:30. Al anochecer, el río iluminado.</p>
+ <p class="transport">396 km, unas 5 h de manejo más la parada. Desde US$ 512 (Pelago), sin reservar. Respaldo: tren K748, Guilin Norte (桂林北站) 14:55 → Fenghuang Gucheng (凤凰古城站) 21:02, 1.ª CNY 424.</p>
+</div></article></div><div class="d7" data-d="9"><article class="day-card"><div class="day-num">Día 9<small>mar 9 mar</small></div><div>
+ <h3>Fenghuang · ciudad antigua a pie</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Fenghuang</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>Mañana en la ciudad antigua, a pie y sin apuro. Tarde libre. El piso de piedra resbala con lluvia.</p>
+ <p class="transport">A pie. La ciudad antigua es gratis; el abono de las casas históricas cuesta unos CNY 128.</p>
+</div></article></div><div class="d7" data-d="10"><article class="day-card"><div class="day-num">Día 10<small>mié 10 mar</small></div><div>
+ <h3>🚄 Fenghuang → Zhangjiajie (G5198, 13:56)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>Mañana libre en Fenghuang, viaje corto y descanso en Zhangjiajie ciudad.</p>
+ <p class="transport">Tren G5198, Fenghuang Gucheng (凤凰古城站) 13:56 → Zhangjiajie Oeste (张家界西站) 14:48, 1.ª CNY 149. Venta: abre el 24 feb. Hotel – estación: 11 km en Fenghuang y 9,1 km en Zhangjiajie.</p>
+</div></article></div><div class="d7" data-d="11"><article class="day-card"><div class="day-num">Día 11<small>jue 11 mar</small></div><div>
+ <h3>Zhangjiajie · Tianmen y Furong, van las dos; el orden, según el clima</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Tianmen y Furong van las dos: eso está decidido. Propuesto: ordenar los días 11, 12 y 13 por pronóstico; el más claro, la montaña Tianmen (Puerta del Cielo); el más nublado, Furong; el otro, libre.</p>
+ <p class="transport">Tianmen: bus, teleférico exprés y escaleras mecánicas; los 999 escalones se evitan (CNY 32). Revisar entre el 1 y el 5 de marzo si hay aviso de mantenimiento.</p>
+</div></article></div><div class="d7" data-d="12"><article class="day-card"><div class="day-num">Día 12<small>vie 12 mar</small></div><div>
+ <h3>Zhangjiajie · Tianmen y Furong, van las dos; el orden, según el clima</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Furong es el pueblo de la cascada, a 80 km. Se puede ver iluminado al anochecer.</p>
+ <p class="transport">Furong en auto con chofer, 7 plazas: CNY 850 ida y vuelta (US$ 128), tarifa web. Entrada CNY 108. Respaldo: tren, 23 min, 1.ª CNY 64.</p>
+</div></article></div><div class="d7" data-d="13"><article class="day-card"><div class="day-num">Día 13<small>sáb 13 mar</small></div><div>
+ <h3>Zhangjiajie · Tianmen y Furong, van las dos; el orden, según el clima</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Último de los tres días flexibles. Si queda libre, descanso y equipaje.</p>
+ <p class="transport">Según lo que falte ver.</p>
+</div></article></div><div class="d7" data-d="14"><article class="day-card"><div class="day-num">Día 14<small>dom 14 mar</small></div><div>
+ <h3>✈ Zhangjiajie → Xi'an (12:00)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Xi'an</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Salida del hotel 9:45. Llegada al hotel de Xi'an alrededor de las 15:15 y descanso.</p>
+ <p class="transport">Sichuan Airlines, 12:00 → 13:35, directo, US$ 143 por persona en Economy (no hay Business directo): es la única excepción a la regla de volar en Business. Aeropuertos: 5,6 km en Zhangjiajie y 37 km en Xi'an; taxi CNY 120–180.</p>
+</div></article></div><div class="d7" data-d="15"><article class="day-card"><div class="day-num">Día 15<small>lun 15 mar</small></div><div>
+ <h3>Xi'an · Muralla, Pagoda del Ganso Salvaje y Gran Tang</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Xi'an</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Mañana libre. Muralla por la Puerta Sur alrededor de las 15:00, Gran Pagoda del Ganso Salvaje por fuera al atardecer y paseo nocturno por la Gran Tang.</p>
+ <p class="transport">Taxi dentro de la ciudad.</p>
+</div></article></div><div class="d7" data-d="16"><article class="day-card"><div class="day-num">Día 16<small>mar 16 mar</small></div><div>
+ <h3>Xi'an · Guerreros de Terracota</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Xi'an</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Guerreros de Terracota a la mañana, con guía. Tarde libre.</p>
+ <p class="transport">43 km desde el hotel. Entrada CNY 120, con pasaporte. Auto del día: US$ 132 (5 plazas) o US$ 168 (7), promedio web.</p>
+</div></article></div><div class="d7" data-d="17"><article class="day-card"><div class="day-num">Día 17<small>mié 17 mar</small></div><div>
+ <h3>🚄 Xi'an → Beijing (G8, 10:09)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>Salida del hotel 8:30. Llegada al hotel de Beijing alrededor de las 15:30, descanso y cena cerca, en Wangfujing. Se retiran las valijas grandes.</p>
+ <p class="transport">Tren G8, Xi'an Norte (西安北站) 10:09 → Beijing Oeste (北京西站) 14:27, 1.ª CNY 889 (~US$ 400 los tres). Venta: abre el 3 mar. Hotel – estación: 17,5 km en Xi'an y 10,4 km en Beijing.</p>
+</div></article></div><div class="d7" data-d="18"><article class="day-card"><div class="day-num">Día 18<small>jue 18 mar</small></div><div>
+ <h3>Beijing · Tian'anmen, Ciudad Prohibida y Jingshan</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>9:45 salida · 10:15 Tian'anmen · 11:00 a 14:00 Ciudad Prohibida, de sur a norte · 14:15 almuerzo · 15:15 parque Jingshan, con vista desde arriba (subida con escalones, opcional) · 16:30 hotel.</p>
+ <p class="transport">Taxi, 4 km. Ciudad Prohibida: 8:30–16:30, última entrada 15:30, cierra los lunes, CNY 40; reserva en línea con pasaporte, 7 días antes (jue 11 mar). Tian'anmen: gratis, con reserva. Jingshan: CNY 2.</p>
+</div></article></div><div class="d7" data-d="19"><article class="day-card"><div class="day-num">Día 19<small>vie 19 mar</small></div><div>
+ <h3>Beijing · Muralla China en Mutianyu</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>8:30 salida · 10:30 llegada · teleférico de subida y de bajada, unas 2 h arriba · 13:30 almuerzo · 14:30 regreso · 16:30 hotel.</p>
+ <p class="transport">73 km por tramo, 1 h 30 a 2 h, en auto con chofer: US$ 124 (5 plazas) o US$ 162 (7), promedio web. Entrada CNY 45 + bus interno 15 + teleférico ida y vuelta 140 = CNY 200 por persona, a confirmar.</p>
+</div></article></div><div class="d7" data-d="20"><article class="day-card"><div class="day-num">Día 20<small>sáb 20 mar</small></div><div>
+ <h3>Beijing · pandas a la mañana</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Propuesto</b></p>
+ <p>8:45 salida · 9:30 a 11:30 casa de los pandas, en el zoológico · 12:15 almuerzo · 14:00 hotel y tarde libre.</p>
+ <p class="transport">Taxi, 14,7 km. En marzo abre de 8:00 a 17:00. Entrada con reserva; confirmar que acepte pasaporte.</p>
+</div></article></div><div class="d7" data-d="21"><article class="day-card"><div class="day-num">Día 21<small>dom 21 mar</small></div><div>
+ <h3>Beijing · mañana libre y hutongs a la tarde</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Mañana de descanso; la recepción despacha las valijas grandes a Shanghai. 14:30 salida · 15:00 a 17:00 caminata corta por los hutongs de Gulou y el lago Houhai · 17:00 té o cena temprana ahí mismo.</p>
+ <p class="transport">Taxi, o metro línea 2. Caminar es gratis; subir a las torres del Tambor o de la Campana es opcional y tiene escaleras empinadas.</p>
+</div></article></div><div class="d7" data-d="22"><article class="day-card"><div class="day-num">Día 22<small>lun 22 mar</small></div><div>
+ <h3>🚄 Beijing → Suzhou (11:00)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Suzhou</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Salida del hotel 9:30 · 16:00 hotel en Suzhou · 17:30 a 20:00 calle Shantang iluminada y cena, a 1,2 km. El paseo en barca es opcional: lo deciden ahí, al ver cómo se sube.</p>
+ <p class="transport">Tren G509, Beijing Sur (北京南站) 11:00 → Suzhou Norte (苏州北站) 15:06, 1.ª CNY 1.001 (~US$ 451 los tres). Venta: abre el 8 mar. Hotel – Beijing Sur: 9,7 km.</p>
+</div></article></div><div class="d7" data-d="23"><article class="day-card"><div class="day-num">Día 23<small>mar 23 mar</small></div><div>
+ <h3>Suzhou · jardín y calle Pingjiang</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Suzhou</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>10:00 salida · 10:30 a 12:15 Jardín del Administrador Humilde · 12:45 almuerzo · 14:00 a 15:45 calle Pingjiang, a pie junto al canal · 16:15 hotel.</p>
+ <p class="transport">Taxi, 4,2 km. Jardín: 7:30–17:30, ~CNY 70, con pasaporte.</p>
+</div></article></div><div class="d7" data-d="24"><article class="day-card"><div class="day-num">Día 24<small>mié 24 mar</small></div><div>
+ <h3>🚄 Suzhou → Shanghai (11:16)</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>10:20 salida del hotel · 11:16 a 11:41 tren · 12:15 hotel en Shanghai, almuerzo y descanso · 18:00 a 20:00 calle Nanjing y Bund iluminado, a pie. Se retiran las valijas grandes.</p>
+ <p class="transport">Tren T7007, estación Suzhou, la central (苏州站, a 3,2 km del hotel) → estación Shanghai, la central (上海站), 1.ª CNY 67 (~US$ 30 los tres). Respaldo: T7009, 12:16. Venta: abre el 10 mar.</p>
+</div></article></div><div class="d7" data-d="25"><article class="day-card"><div class="day-num">Día 25<small>jue 25 mar</small></div><div>
+ <h3>Shanghai · Torre de Shanghai y Maglev</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>10:30 a 12:30 mirador de la Torre de Shanghai · 13:00 almuerzo en Pudong · 14:30 a 16:00 tren Maglev, ida y vuelta · regreso al hotel. Si está nublado, se cambia por el viernes.</p>
+ <p class="transport">Metro o taxi. Torre: ~CNY 180 por persona; horario a confirmar, las fuentes no coinciden. Maglev: estación Longyang Road (龙阳路站) → aeropuerto de Pudong, 8 min, CNY 50 ida o ~80 ida y vuelta.</p>
+</div></article></div><div class="d7" data-d="26"><article class="day-card"><div class="day-num">Día 26<small>vie 26 mar</small></div><div>
+ <h3>Shanghai · templo Jing'an y tarde libre</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>10:30 a 12:00 templo Jing'an · almuerzo · tarde libre.</p>
+ <p class="transport">Metro línea 2, estación Jing'an Temple (静安寺站), o taxi. Entrada ~CNY 50; abre de 7:30 a 17:00.</p>
+</div></article></div><div class="d7" data-d="27"><article class="day-card"><div class="day-num">Día 27<small>sáb 27 mar</small></div><div>
+ <h3>Shanghai · día libre</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Día libre, sin plan fijo.</p>
+ <p class="transport">Sin traslados previstos.</p>
+</div></article></div><div class="d7" data-d="28"><article class="day-card"><div class="day-num">Día 28<small>dom 28 mar</small></div><div>
+ <h3>Shanghai · descanso y equipaje</h3>
+ <p><strong>Dormir:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decidido</b></p>
+ <p>Día de descanso y equipaje para Japón.</p>
+ <p class="transport">Sin traslados.</p>
+</div></article></div><div class="d7" data-d="29"><article class="day-card"><div class="day-num">Día 29<small>lun 29 mar</small></div><div>
+ <h3>✈ Shanghai → Japón</h3>
+ <p><b style="color:#2f6f4e">Decidido</b></p>
+ <p>Fin de la etapa China. Vuelo a Japón, sin elegir.</p>
+ <p class="transport">Vuelo sin buscar. Tope de la estadía sin visa: 30 días. Figura como 30 o como 31 de marzo según el documento (a verificar); saliendo el 29, el plan entra en los dos casos.</p>
+</div></article></div></div><div class="t-en"><div class="d7" data-d="1"><article class="day-card"><div class="day-num">Day 1<small>Mon, Mar 1</small></div><div>
+ <h3>✈ Arrival in Guangzhou (~04:00) · rest</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Guangzhou</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Pre-dawn arrival from Tashkent. Hotel, breakfast and a rest day, no sightseeing. At the hotel around 6:30. The hotel (Argyle Waifiden) still has to be asked whether it hands over the room early or the night of Sunday, February 28 must be booked too.</p>
+ <p class="transport">Airport → hotel: 34–39 km. 7-seat van with driver, reference US$ 79 (CantonRide); 9-seat, US$ 109. Not booked.</p>
+</div></article></div><div class="d7" data-d="2"><article class="day-card"><div class="day-num">Day 2<small>Tue, Mar 2</small></div><div>
+ <h3>Guangzhou · easy day, courier and Pearl River cruise</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Guangzhou</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Easy day. The 4 large suitcases leave by courier to the Beijing hotel; from here on, carry-on only. Evening cruise on the Pearl River.</p>
+ <p class="transport">SF Express: CNY 150–310 per suitcase (estimate). The Beijing hotel still has to confirm it will keep them until the 17th.</p>
+</div></article></div><div class="d7" data-d="3"><article class="day-card"><div class="day-num">Day 3<small>Wed, Mar 3</small></div><div>
+ <h3>🚄 Guangzhou → Shenzhen · arrival and rest</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shenzhen</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Short transfer and check-in in Futian, the recommended central area.</p>
+ <p class="transport">1st-class train, ~US$ 48 for three: Guangzhou East station (广州东站) → Futian station (福田站), or 7-seat car with driver, US$ 179. 133 km.</p>
+</div></article></div><div class="d7" data-d="4"><article class="day-card"><div class="day-num">Day 4<small>Thu, Mar 4</small></div><div>
+ <h3>Shenzhen · robots at Galaxy WORLD and the DJI store</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shenzhen</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Robots at Galaxy WORLD (星河WORLD, Longgang, metro line 10, Yabao), opening at 10:00. Rest, then DJI at OCT Harbour in the afternoon (10:00–22:00).</p>
+ <p class="transport">Taxi or metro. Robot entry: CNY 49 basic, CNY 568 full. Show times to be confirmed in February.</p>
+</div></article></div><div class="d7" data-d="5"><article class="day-card"><div class="day-num">Day 5<small>Fri, Mar 5</small></div><div>
+ <h3>Shenzhen · free morning and Huaqiangbei</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shenzhen</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Free morning. From 14:00 to 17:30, Huaqiangbei, to see the latest electronics.</p>
+ <p class="transport">Taxi or metro within the city.</p>
+</div></article></div><div class="d7" data-d="6"><article class="day-card"><div class="day-num">Day 6<small>Sat, Mar 6</small></div><div>
+ <h3>🚄 Shenzhen → Guilin (T2904, 11:46)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Guilin</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>Afternoon arrival. Optional: a short walk along the Li River promenade, about 2 km round trip.</p>
+ <p class="transport">Train T2904, Shenzhen North (深圳北站) 11:46 → Guilin North (桂林北站) 14:40, 1st class CNY 439.50 each (~US$ 198 for three). Sales open Feb 20.</p>
+</div></article></div><div class="d7" data-d="7"><article class="day-card"><div class="day-num">Day 7<small>Sun, Mar 7</small></div><div>
+ <h3>Guilin · 4★ Li River cruise (10:00)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Guilin</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>4★ cruise to Yangshuo, lunch included. Optional short evening walk to the Sun and Moon Pagodas. Proposed plan B if the river is low: a day by car to Xingping, no rafts.</p>
+ <p class="transport">Leave the hotel at 8:15 → Zhujiang pier, 22.4 km. CNY 360 each. Return from Yangshuo with a driver (66 km), to be hired. Confirm timetable and river level in late February.</p>
+</div></article></div><div class="d7" data-d="8"><article class="day-card"><div class="day-num">Day 8<small>Mon, Mar 8</small></div><div>
+ <h3>🚗 Guilin → Fenghuang (car with driver)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Fenghuang</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>Leave at 9:00, lunch and a rest halfway, arrival around 15:30. At dusk, the illuminated river.</p>
+ <p class="transport">396 km, about 5 h of driving plus the stop. From US$ 512 (Pelago), not booked. Backup: train K748, Guilin North (桂林北站) 14:55 → Fenghuang Gucheng (凤凰古城站) 21:02, 1st class CNY 424.</p>
+</div></article></div><div class="d7" data-d="9"><article class="day-card"><div class="day-num">Day 9<small>Tue, Mar 9</small></div><div>
+ <h3>Fenghuang · old town on foot</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Fenghuang</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>Morning in the old town, on foot and unhurried. Free afternoon. The stone paving is slippery in the rain.</p>
+ <p class="transport">On foot. The old town is free; the historic-house pass is about CNY 128.</p>
+</div></article></div><div class="d7" data-d="10"><article class="day-card"><div class="day-num">Day 10<small>Wed, Mar 10</small></div><div>
+ <h3>🚄 Fenghuang → Zhangjiajie (G5198, 13:56)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>Free morning in Fenghuang, a short ride and rest in Zhangjiajie city.</p>
+ <p class="transport">Train G5198, Fenghuang Gucheng (凤凰古城站) 13:56 → Zhangjiajie West (张家界西站) 14:48, 1st class CNY 149. Sales open Feb 24. Hotel – station: 11 km in Fenghuang and 9.1 km in Zhangjiajie.</p>
+</div></article></div><div class="d7" data-d="11"><article class="day-card"><div class="day-num">Day 11<small>Thu, Mar 11</small></div><div>
+ <h3>Zhangjiajie · Tianmen and Furong, both in; the order depends on the weather</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Tianmen and Furong are both in: that is decided. Proposed: arrange the 11th, 12th and 13th by forecast; Tianmen Mountain (Heaven's Gate) on the clearest day, Furong on the cloudiest, and the other one free.</p>
+ <p class="transport">Tianmen: bus, express cableway and escalators; the 999 steps can be skipped (CNY 32). Check March 1–5 for a maintenance notice.</p>
+</div></article></div><div class="d7" data-d="12"><article class="day-card"><div class="day-num">Day 12<small>Fri, Mar 12</small></div><div>
+ <h3>Zhangjiajie · Tianmen and Furong, both in; the order depends on the weather</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Furong is the waterfall town, 80 km away. It can be seen illuminated at dusk.</p>
+ <p class="transport">Furong by 7-seat car with driver: CNY 850 round trip (US$ 128), web rate. Entry CNY 108. Backup: train, 23 min, 1st class CNY 64.</p>
+</div></article></div><div class="d7" data-d="13"><article class="day-card"><div class="day-num">Day 13<small>Sat, Mar 13</small></div><div>
+ <h3>Zhangjiajie · Tianmen and Furong, both in; the order depends on the weather</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Zhangjiajie</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Last of the three flexible days. If it ends up free, rest and packing.</p>
+ <p class="transport">Depending on what is left to see.</p>
+</div></article></div><div class="d7" data-d="14"><article class="day-card"><div class="day-num">Day 14<small>Sun, Mar 14</small></div><div>
+ <h3>✈ Zhangjiajie → Xi'an (12:00)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Xi'an</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Leave the hotel at 9:45. Arrival at the Xi'an hotel around 15:15, then rest.</p>
+ <p class="transport">Sichuan Airlines, 12:00 → 13:35, nonstop, US$ 143 each in Economy (no nonstop Business): the only exception to the Business rule. Airports: 5.6 km in Zhangjiajie and 37 km in Xi'an; taxi CNY 120–180.</p>
+</div></article></div><div class="d7" data-d="15"><article class="day-card"><div class="day-num">Day 15<small>Mon, Mar 15</small></div><div>
+ <h3>Xi'an · City Wall, Wild Goose Pagoda and Great Tang</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Xi'an</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Free morning. City Wall from the South Gate around 15:00, Great Wild Goose Pagoda from the outside at sunset and an evening stroll through the Great Tang mall.</p>
+ <p class="transport">Taxi within the city.</p>
+</div></article></div><div class="d7" data-d="16"><article class="day-card"><div class="day-num">Day 16<small>Tue, Mar 16</small></div><div>
+ <h3>Xi'an · Terracotta Warriors</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Xi'an</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Terracotta Warriors in the morning, with a guide. Free afternoon.</p>
+ <p class="transport">43 km from the hotel. Entry CNY 120, with passport. Car for the day: US$ 132 (5 seats) or US$ 168 (7), web average.</p>
+</div></article></div><div class="d7" data-d="17"><article class="day-card"><div class="day-num">Day 17<small>Wed, Mar 17</small></div><div>
+ <h3>🚄 Xi'an → Beijing (G8, 10:09)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>Leave the hotel at 8:30. Arrival at the Beijing hotel around 15:30, rest and dinner nearby in Wangfujing. The large suitcases are picked up.</p>
+ <p class="transport">Train G8, Xi'an North (西安北站) 10:09 → Beijing West (北京西站) 14:27, 1st class CNY 889 (~US$ 400 for three). Sales open Mar 3. Hotel – station: 17.5 km in Xi'an and 10.4 km in Beijing.</p>
+</div></article></div><div class="d7" data-d="18"><article class="day-card"><div class="day-num">Day 18<small>Thu, Mar 18</small></div><div>
+ <h3>Beijing · Tian'anmen, Forbidden City and Jingshan</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>9:45 departure · 10:15 Tian'anmen · 11:00 to 14:00 Forbidden City, south to north · 14:15 lunch · 15:15 Jingshan Park, with the view from above (stepped climb, optional) · 16:30 hotel.</p>
+ <p class="transport">Taxi, 4 km. Forbidden City: 8:30–16:30, last entry 15:30, closed Mondays, CNY 40; book online with passport 7 days ahead (Thu, Mar 11). Tian'anmen: free, reservation needed. Jingshan: CNY 2.</p>
+</div></article></div><div class="d7" data-d="19"><article class="day-card"><div class="day-num">Day 19<small>Fri, Mar 19</small></div><div>
+ <h3>Beijing · Great Wall at Mutianyu</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>8:30 departure · 10:30 arrival · cable car up and down, about 2 h on the Wall · 13:30 lunch · 14:30 return · 16:30 hotel.</p>
+ <p class="transport">73 km each way, 1.5 to 2 h, by car with driver: US$ 124 (5 seats) or US$ 162 (7), web average. Entry CNY 45 + shuttle 15 + round-trip cable car 140 = CNY 200 each, to be confirmed.</p>
+</div></article></div><div class="d7" data-d="20"><article class="day-card"><div class="day-num">Day 20<small>Sat, Mar 20</small></div><div>
+ <h3>Beijing · pandas in the morning</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#8a6100">Proposed</b></p>
+ <p>8:45 departure · 9:30 to 11:30 panda house, at the zoo · 12:15 lunch · 14:00 hotel and free afternoon.</p>
+ <p class="transport">Taxi, 14.7 km. Open 8:00 to 17:00 in March. Reservation needed; confirm passports are accepted.</p>
+</div></article></div><div class="d7" data-d="21"><article class="day-card"><div class="day-num">Day 21<small>Sun, Mar 21</small></div><div>
+ <h3>Beijing · free morning and hutongs in the afternoon</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Beijing</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Restful morning; the front desk ships the large suitcases to Shanghai. 14:30 departure · 15:00 to 17:00 short walk through the Gulou hutongs and Houhai Lake · 17:00 tea or an early dinner right there.</p>
+ <p class="transport">Taxi, or metro line 2. Walking is free; climbing the Drum or Bell Tower is optional and has steep stairs.</p>
+</div></article></div><div class="d7" data-d="22"><article class="day-card"><div class="day-num">Day 22<small>Mon, Mar 22</small></div><div>
+ <h3>🚄 Beijing → Suzhou (11:00)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Suzhou</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Leave the hotel at 9:30 · 16:00 hotel in Suzhou · 17:30 to 20:00 Shantang Street lit up and dinner, 1.2 km away. The boat ride is optional: decided there, on seeing how it is boarded.</p>
+ <p class="transport">Train G509, Beijing South (北京南站) 11:00 → Suzhou North (苏州北站) 15:06, 1st class CNY 1,001 (~US$ 451 for three). Sales open Mar 8. Hotel – Beijing South: 9.7 km.</p>
+</div></article></div><div class="d7" data-d="23"><article class="day-card"><div class="day-num">Day 23<small>Tue, Mar 23</small></div><div>
+ <h3>Suzhou · garden and Pingjiang Road</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Suzhou</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>10:00 departure · 10:30 to 12:15 Humble Administrator's Garden · 12:45 lunch · 14:00 to 15:45 Pingjiang Road, on foot along the canal · 16:15 hotel.</p>
+ <p class="transport">Taxi, 4.2 km. Garden: 7:30–17:30, ~CNY 70, with passport.</p>
+</div></article></div><div class="d7" data-d="24"><article class="day-card"><div class="day-num">Day 24<small>Wed, Mar 24</small></div><div>
+ <h3>🚄 Suzhou → Shanghai (11:16)</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>10:20 leave the hotel · 11:16 to 11:41 train · 12:15 hotel in Shanghai, lunch and rest · 18:00 to 20:00 Nanjing Road and the Bund lit up, on foot. The large suitcases are picked up.</p>
+ <p class="transport">Train T7007, Suzhou station, the central one (苏州站, 3.2 km from the hotel) → Shanghai station, the central one (上海站), 1st class CNY 67 (~US$ 30 for three). Backup: T7009, 12:16. Sales open Mar 10.</p>
+</div></article></div><div class="d7" data-d="25"><article class="day-card"><div class="day-num">Day 25<small>Thu, Mar 25</small></div><div>
+ <h3>Shanghai · Shanghai Tower and Maglev</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>10:30 to 12:30 Shanghai Tower observation deck · 13:00 lunch in Pudong · 14:30 to 16:00 Maglev train, round trip · back to the hotel. If cloudy, swap with Friday.</p>
+ <p class="transport">Metro or taxi. Tower: ~CNY 180 each; hours to be confirmed, sources disagree. Maglev: Longyang Road station (龙阳路站) → Pudong Airport, 8 min, CNY 50 one way or ~80 round trip.</p>
+</div></article></div><div class="d7" data-d="26"><article class="day-card"><div class="day-num">Day 26<small>Fri, Mar 26</small></div><div>
+ <h3>Shanghai · Jing'an Temple and free afternoon</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>10:30 to 12:00 Jing'an Temple · lunch · free afternoon.</p>
+ <p class="transport">Metro line 2, Jing'an Temple station (静安寺站), or taxi. Entry ~CNY 50; open 7:30 to 17:00.</p>
+</div></article></div><div class="d7" data-d="27"><article class="day-card"><div class="day-num">Day 27<small>Sat, Mar 27</small></div><div>
+ <h3>Shanghai · free day</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Free day, no fixed plan.</p>
+ <p class="transport">No transfers planned.</p>
+</div></article></div><div class="d7" data-d="28"><article class="day-card"><div class="day-num">Day 28<small>Sun, Mar 28</small></div><div>
+ <h3>Shanghai · rest and packing</h3>
+ <p><strong>Sleep:</strong> <span class="overnight-text">Shanghai</span> · <b style="color:#2f6f4e">Decided</b></p>
+ <p>Rest day and packing for Japan.</p>
+ <p class="transport">No transfers.</p>
+</div></article></div><div class="d7" data-d="29"><article class="day-card"><div class="day-num">Day 29<small>Mon, Mar 29</small></div><div>
+ <h3>✈ Shanghai → Japan</h3>
+ <p><b style="color:#2f6f4e">Decided</b></p>
+ <p>End of the China leg. Flight to Japan, not chosen yet.</p>
+ <p class="transport">Flight not searched yet. Visa-free limit: 30 days. It appears as March 30 or March 31 depending on the document (to verify); leaving on the 29th, the plan fits either way.</p>
+</div></article></div></div>
+<p class="muted"><span class="lt-es">Contenido: <b>CHINA27 v0.14</b>, según el Informe de decisiones v0.9 (30 dic 2026). Nada reservado. Las fichas son las del documento madre.</span><span class="lt-en">Content: <b>CHINA27 v0.14</b>, per the Decisions report v0.9 (Dec 30, 2026). Nothing booked. The cards are those of the master document.</span></p>
+</section></main>
 <script>
-var DAYS = [{"n": 1, "fecha": "lun 1 mar", "m": 3, "d": 1, "html": "<div>\n <h3>✈ Tashkent → Guangzhou · llegada de madrugada y día de descanso</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Guangzhou</span></p>\n <p><b>Vuelo propuesto (a decidir por Néstor):</b> Uzbekistan Airways, sale de Tashkent el <b>domingo 28 feb a las 18:15</b> y aterriza en Guangzhou Baiyun (CAN) el <b>lunes 1 mar a las 04:00</b>, directo, 6 h 45. Alternativas el mismo domingo: Centrum Air 17:35 → 03:15 y Qanot Sharq 18:00 → 03:30. Horarios vistos en Google Flights el 10 dic 2026; todavía sin precio publicado. El lunes 1 no aparece ningún directo.</p><p><b>Migraciones con pasaporte argentino</b> (exención de visa de 30 días, prorrogada hasta el 31 dic 2028). El conteo arranca a las 00:00 del martes 2: <b>tope legal miércoles 31 mar</b>; salida planificada el lunes 29, con dos días de colchón. Entrar y salir los tres con el mismo pasaporte.</p><p><b>El hotel se reserva desde la noche del domingo 28</b>, así la habitación está lista a las 05:00. Traslado privado contratado de antemano (a esa hora no conviene improvisar). Dormir hasta el mediodía; a la tarde, caminata corta por la isla de <b>Shamian</b> (peatonal, arquitectura europea, cafés) y cena temprano. Activar Alipay y la eSIM.</p>\n <p class=\"transport\">✈ Tashkent (TAS) dom 28 feb 18:15 → Guangzhou (CAN) lun 1 mar 04:00 · 🚐 aeropuerto → hotel <b>≈ 35 km · 40 min</b> (de madrugada).</p>\n <p class=\"hotel\">🏨 <strong>Guangzhou:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Zhujiang New Town (Tianhe), sobre el metro y el río, o la isla de Shamian · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <b>desde la noche del dom 28 feb</b> (llegada 05:00) · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Guangzhou%2C%20Guangdong%2C%20China&startDate=2027-02-28&endDate=2027-03-04&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 2, "fecha": "mar 2 mar", "m": 3, "d": 2, "html": "<div>\n <h3>🏮 Guangzhou sin apuro: dim sum, Academia del Clan Chen y río de las Perlas</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Guangzhou</span></p>\n <p><b>Día siguiente al vuelo nocturno: mañana libre.</b> Al mediodía, <b>dim sum</b> («yum cha», lo que Guangzhou hace mejor que nadie). Después, la <b>Academia del Clan Chen</b> (1894, la mejor talla de madera y cerámica del sur) y vuelta al hotel.</p><p>Al anochecer, si hay ganas, <b>paseo en barco por el río de las Perlas</b> con la Canton Tower iluminada. Todo es opcional: si el cuerpo pide descanso, se descansa. Mañana es Shenzhen.</p>\n <p class=\"transport\">🚇 metro o DiDi dentro de la ciudad · trayectos de 15–25 min.</p>\n <p class=\"hotel\">🏨 <strong>Guangzhou:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Zhujiang New Town (Tianhe), sobre el metro y el río, o la isla de Shamian · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <b>desde la noche del dom 28 feb</b> (llegada 05:00) · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Guangzhou%2C%20Guangdong%2C%20China&startDate=2027-02-28&endDate=2027-03-04&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 3, "fecha": "mié 3 mar", "m": 3, "d": 3, "html": "<div>\n <h3>🤖 Shenzhen en el día con guía: Huaqiangbei, DJI y la torre Ping An</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Guangzhou</span></p>\n <p><b>El día de tecnología, pedido por Néstor. Con guía (⏳ a cotizar).</b> Tren bala de <b>Guangzhou Sur a Shenzhen</b>, 30 a 40 minutos. Es la ciudad que en 1980 era un pueblo de pescadores y hoy es la sede de DJI, Huawei, Tencent y BYD.</p><p><b>Huaqiangbei</b>, el mercado de electrónica más grande del mundo: edificios enteros de componentes, drones, teléfonos y gadgets → <b>tienda insignia de DJI</b> → <b>torre Ping An</b> (599 m), mirador en el piso 116 → paseo por la bahía de Shenzhen o el distrito de Nanshan, donde están las sedes.</p><p>A pedirle al guía: probar un <b>taxi sin conductor</b> y ver un punto de <b>reparto con drones</b>, si un extranjero puede usarlos ese día. Vuelta a Guangzhou ≈ 18:30. Mañana se viaja: valijas a la noche.</p>\n <p class=\"transport\">🚄 Guangzhou Sur ⇄ Shenzhen · <b>≈ 105 km · 30–40 min</b> por tramo (+ 40 min del hotel a la estación).</p>\n <p class=\"hotel\">🏨 <strong>Guangzhou:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Zhujiang New Town (Tianhe), sobre el metro y el río, o la isla de Shamian · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <b>desde la noche del dom 28 feb</b> (llegada 05:00) · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Guangzhou%2C%20Guangdong%2C%20China&startDate=2027-02-28&endDate=2027-03-04&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 4, "fecha": "jue 4 mar", "m": 3, "d": 4, "html": "<div>\n <h3>🚄 Guangzhou → Guilin en tren bala y auto a Yangshuo</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Yangshuo</span></p>\n <p>Checkout sin apuro y tren de media mañana desde <b>Guangzhou Sur</b>: ≈ 2 h 30 a 3 h hasta Guilin. Clase Business o Primera; las valijas van en los estantes del extremo del vagón.</p><p>En la estación espera el <b>auto de la agencia</b>: 1 h 30 hasta <b>Yangshuo</b>, entre los cerros. Un solo hotel para las cuatro noches, fuera del pueblo. Tarde y noche libres.</p>\n <p class=\"transport\">🚄 Guangzhou Sur → Guilin · <b>≈ 480 km · 2 h 30–3 h</b> · 🚐 Guilin → Yangshuo <b>≈ 80 km · 1 h 30</b> (+ 40 min hotel → estación).</p>\n <p class=\"hotel\">🏨 <strong>Yangshuo:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: resort sobre el río Li o el Yulong, a 10–15 min del pueblo (silencio y vista a los cerros) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Yangshuo%2C%20Guilin%2C%20Guangxi%2C%20China&startDate=2027-03-04&endDate=2027-03-08&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 5, "fecha": "vie 5 mar", "m": 3, "d": 5, "html": "<div>\n <h3>☕ Día libre en Yangshuo</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Yangshuo</span></p>\n <p><b>Día libre, sin plan.</b> El hotel, el río y los cerros alrededor. Caminata o bicicleta eléctrica por los senderos planos de la orilla, si hay ganas.</p><p>Marzo trae llovizna y bruma: los cerros entre la niebla son el paisaje clásico de la pintura china.</p>\n <p class=\"transport\">🚶 sin traslados.</p>\n <p class=\"hotel\">🏨 <strong>Yangshuo:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: resort sobre el río Li o el Yulong, a 10–15 min del pueblo (silencio y vista a los cerros) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Yangshuo%2C%20Guilin%2C%20Guangxi%2C%20China&startDate=2027-03-04&endDate=2027-03-08&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 6, "fecha": "sáb 6 mar", "m": 3, "d": 6, "html": "<div>\n <h3>🎋 Campiña de Yangshuo con guía: río Yulong en balsa de bambú y Colina de la Luna</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Yangshuo</span></p>\n <p><b>Día con guía y chofer (⏳ a cotizar):</b> la campiña es el motivo para venir a Yangshuo. <b>Balsa de bambú por el río Yulong</b> (≈ 1 h, aguas quietas, dos personas por balsa más el balsero) → camino de los <b>Diez Li</b> entre arrozales y cerros → <b>Colina de la Luna</b>, vista desde abajo (la subida son 800 escalones: no hace falta).</p><p>Almuerzo en una casa de campo. Vuelta al hotel a media tarde.</p>\n <p class=\"transport\">🚐 circuito por la campiña de Yangshuo <b>≈ 30 km</b> en tramos de 10–20 min.</p>\n <p class=\"hotel\">🏨 <strong>Yangshuo:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: resort sobre el río Li o el Yulong, a 10–15 min del pueblo (silencio y vista a los cerros) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Yangshuo%2C%20Guilin%2C%20Guangxi%2C%20China&startDate=2027-03-04&endDate=2027-03-08&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 7, "fecha": "dom 7 mar", "m": 3, "d": 7, "html": "<div>\n <h3>⛴ Xingping y el río Li: el paisaje del billete de 20 yuanes</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Yangshuo</span></p>\n <p>Auto a <b>Xingping</b> (40 min), el pueblo viejo sobre el río. Desde ahí, <b>barca por el tramo más lindo del río Li</b>, entre Xingping y Yangdi (≈ 1 h 30): son los cerros que están impresos en el <b>billete de 20 yuanes</b>. Reemplaza al crucero largo de cuatro horas y evita madrugar.</p><p>Opcional, con cielo abierto: mirador de <b>Xianggong</b> (15 min de escalones; la mejor vista de la zona). A la noche, opcional: <b>Impression Liu Sanjie</b>, el espectáculo sobre el río dirigido por Zhang Yimou (verificar que haya función en marzo). Valijas: mañana se vuela a Chengdu.</p>\n <p class=\"transport\">🚐 Yangshuo ⇄ Xingping <b>≈ 27 km · 40 min</b> por tramo · ⛴ barca por el río Li ≈ 1 h 30.</p>\n <p class=\"hotel\">🏨 <strong>Yangshuo:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: resort sobre el río Li o el Yulong, a 10–15 min del pueblo (silencio y vista a los cerros) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Yangshuo%2C%20Guilin%2C%20Guangxi%2C%20China&startDate=2027-03-04&endDate=2027-03-08&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 8, "fecha": "lun 8 mar", "m": 3, "d": 8, "html": "<div>\n <h3>✈ Yangshuo → Guilin → Chengdu</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Chengdu</span></p>\n <p>Auto de Yangshuo al <b>aeropuerto de Guilin (KWL)</b>, ≈ 1 h 30, y <b>vuelo a Chengdu</b>, ≈ 1 h 45. Es el único vuelo interno del viaje.</p><p>Chengdu tiene dos aeropuertos: Shuangliu queda a 20 km del centro y Tianfu a 55. Traslado al hotel y tarde libre. Es la capital de Sichuan: la comida es <b>picante</b> de verdad; se puede pedir sin picante («bu la»).</p>\n <p class=\"transport\">🚐 Yangshuo → aeropuerto KWL <b>≈ 85 km · 1 h 30</b> · ✈ Guilin → Chengdu <b>≈ 830 km · 1 h 45</b> · 🚐 aeropuerto → hotel <b>20–55 km · 30–60 min</b>.</p>\n <p class=\"hotel\">🏨 <strong>Chengdu:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: centro, cerca de Taikoo Li y Chunxi Road (metro; a 30–40 min de los pandas) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Chengdu%2C%20Sichuan%2C%20China&startDate=2027-03-08&endDate=2027-03-11&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 9, "fecha": "mar 9 mar", "m": 3, "d": 9, "html": "<div>\n <h3>🐼 Pandas gigantes con guía · casa de té en el Parque del Pueblo</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Chengdu</span></p>\n <p><b>Con guía y chofer (⏳ a cotizar).</b> Salida <b>07:30</b>: los pandas comen y se mueven a primera hora; a media mañana ya duermen. <b>Base de Investigación y Cría del Panda Gigante</b>: adultos, crías y pandas rojos, en un parque arbolado. Son 2 a 3 horas; hay carritos eléctricos para las subidas.</p><p>Vuelta al centro antes del mediodía. Tarde tranquila: <b>Parque del Pueblo</b> y su casa de té centenaria (taza de té con tapa y vecinos jugando al mahjong) y las <b>callejuelas Kuanzhai</b>.</p>\n <p class=\"transport\">🚐 hotel ⇄ base de pandas <b>≈ 12 km · 30–40 min</b> por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Chengdu:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: centro, cerca de Taikoo Li y Chunxi Road (metro; a 30–40 min de los pandas) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Chengdu%2C%20Sichuan%2C%20China&startDate=2027-03-08&endDate=2027-03-11&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 10, "fecha": "mié 10 mar", "m": 3, "d": 10, "html": "<div>\n <h3>☕ Día libre · Buda Gigante de Leshan (opcional) · valijas</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Chengdu</span></p>\n <p><b>Día de reserva.</b> Opcional, de día entero: el <b>Buda Gigante de Leshan</b>, 71 m tallados en la roca en el siglo VIII, Patrimonio de la Humanidad. Se ve entero desde un <b>barco</b>, sin bajar los 250 escalones del acantilado. Son 2 h por tramo en auto.</p><p>Si se quedan en la ciudad: <b>monasterio de Wenshu</b> y su casa de té, y a la noche el espectáculo de <b>ópera de Sichuan</b> con cambio de máscaras. Valijas: mañana, tren bala a Xi'an.</p>\n <p class=\"transport\">🚐 opcional: Chengdu ⇄ Leshan ≈ 150 km · 2 h por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Chengdu:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: centro, cerca de Taikoo Li y Chunxi Road (metro; a 30–40 min de los pandas) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Chengdu%2C%20Sichuan%2C%20China&startDate=2027-03-08&endDate=2027-03-11&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 11, "fecha": "jue 11 mar", "m": 3, "d": 11, "html": "<div>\n <h3>🚄 Chengdu → Xi'an en tren bala · Torre de la Campana iluminada</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Xi'an</span></p>\n <p>Tren de media mañana de <b>Chengdu Este a Xi'an Norte</b>: 658 km bajo la cordillera de Qinling, en 3 h 15 a 4 h. Clase Business o Primera.</p><p>Traslado al hotel dentro de la muralla (≈ 40 min). Al anochecer, la <b>Torre de la Campana</b> y la del Tambor iluminadas, a pie.</p>\n <p class=\"transport\">🚄 Chengdu Este → Xi'an Norte · <b>≈ 660 km · 3 h 15–4 h</b> (+ 30 min hotel → estación y 40 min estación → hotel).</p>\n <p class=\"hotel\">🏨 <strong>Xi'an:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: dentro de la muralla, cerca de la Torre de la Campana o la Puerta Sur · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Xi%27an%2C%20Shaanxi%2C%20China&startDate=2027-03-11&endDate=2027-03-16&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 12, "fecha": "vie 12 mar", "m": 3, "d": 12, "html": "<div>\n <h3>🚲 Muralla de Xi'an y Barrio Musulmán</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Xi'an</span></p>\n <p>Mañana libre. Después del mediodía, subir a la <b>muralla</b> por la <b>Puerta Sur</b>: 14 km de perímetro, 12 m de ancho arriba. Se recorre un tramo a pie o en <b>carrito eléctrico</b> (hay bicicletas, pero el piso es de ladrillo irregular).</p><p>Al atardecer, <b>Barrio Musulmán</b>: la calle de comida detrás de la Torre del Tambor y, en un callejón, la <b>Gran Mezquita</b>, con patios de arquitectura china.</p>\n <p class=\"transport\">🚶 todo dentro de la muralla · a pie o 10 min en DiDi.</p>\n <p class=\"hotel\">🏨 <strong>Xi'an:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: dentro de la muralla, cerca de la Torre de la Campana o la Puerta Sur · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Xi%27an%2C%20Shaanxi%2C%20China&startDate=2027-03-11&endDate=2027-03-16&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 13, "fecha": "sáb 13 mar", "m": 3, "d": 13, "html": "<div>\n <h3>☕ Día libre · calle de los calígrafos</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Xi'an</span></p>\n <p><b>Día de reserva, sin plan fijo.</b> Paseo corto por <b>Shuyuanmen</b>, la calle de los calígrafos junto a la Puerta Sur (pinceles, sellos, papel), y café.</p><p>Sábado: lo turístico está más lleno; por eso hoy es el día libre.</p>\n <p class=\"transport\">🚶 a pie desde el hotel.</p>\n <p class=\"hotel\">🏨 <strong>Xi'an:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: dentro de la muralla, cerca de la Torre de la Campana o la Puerta Sur · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Xi%27an%2C%20Shaanxi%2C%20China&startDate=2027-03-11&endDate=2027-03-16&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 14, "fecha": "dom 14 mar", "m": 3, "d": 14, "html": "<div>\n <h3>🏛 Gran Pagoda del Ganso Salvaje y Museo de Historia de Shaanxi</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Xi'an</span></p>\n <p><b>Museo de Historia de Shaanxi</b>: lo mejor de las dinastías Zhou, Qin, Han y Tang. Cierra los lunes y la entrada (con pasaporte) se agota rápido: <b>reservar apenas abra la venta</b>.</p><p>A 15 min a pie, la <b>Gran Pagoda del Ganso Salvaje</b> (año 652) y sus jardines. Al anochecer, la avenida peatonal de la <b>Gran Ciudad Tang que Nunca Duerme</b>, toda iluminada.</p>\n <p class=\"transport\">🚕 hotel ⇄ zona de la pagoda ≈ 6 km · 20 min.</p>\n <p class=\"hotel\">🏨 <strong>Xi'an:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: dentro de la muralla, cerca de la Torre de la Campana o la Puerta Sur · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Xi%27an%2C%20Shaanxi%2C%20China&startDate=2027-03-11&endDate=2027-03-16&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 15, "fecha": "lun 15 mar", "m": 3, "d": 15, "html": "<div>\n <h3>🗿 Guerreros de Terracota con guía · valijas</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Xi'an</span></p>\n <p><b>El día fuerte de Xi'an, con guía y chofer (⏳ a contratar), en lunes: el día de menos gente.</b> Salida 08:30 para llegar antes que los grupos. 40 km al este. Orden que conviene: <b>fosa 1</b> (la grande, 6.000 figuras), fosa 3 (el puesto de mando), fosa 2 y el salón de los <b>carros de bronce</b>.</p><p>Son 2 h 30 a 3 h de pie y caminando; hay carritos eléctricos entre el estacionamiento y el ingreso. Vuelta al hotel para almorzar tarde, descansar y armar las valijas: mañana, tren bala a Pekín.</p>\n <p class=\"transport\">🚐 Xi'an ⇄ Museo de los Guerreros de Terracota <b>≈ 42 km · 1 h</b> por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Xi'an:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: dentro de la muralla, cerca de la Torre de la Campana o la Puerta Sur · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Xi%27an%2C%20Shaanxi%2C%20China&startDate=2027-03-11&endDate=2027-03-16&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 16, "fecha": "mar 16 mar", "m": 3, "d": 16, "html": "<div>\n <h3>🚄 Xi'an → Pekín en tren bala · primera noche</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p>Tren de media mañana desde <b>Xi'an Norte</b> a <b>Pekín Oeste</b>: ≈ 4 h 30 a 300 km/h. Clase Business (asiento cama, comida incluida) o Primera.</p><p>Traslado al hotel (≈ 30 min). Noche tranquila: caminata por <b>Wangfujing</b> y cena cerca.</p>\n <p class=\"transport\">🚄 Xi'an Norte → Pekín Oeste · <b>≈ 1.200 km · 4 h 30</b> (+ 40 min hotel → estación y 30 min estación → hotel).</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 17, "fecha": "mié 17 mar", "m": 3, "d": 17, "html": "<div>\n <h3>⛩ Templo del Cielo · tarde libre</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p>Media mañana en el <b>Templo del Cielo</b>: el parque donde los jubilados de Pekín hacen taichí, cantan y juegan a las cartas, y el <b>Salón de la Oración por las Buenas Cosechas</b>, de madera y sin un solo clavo.</p><p>Tarde libre: es el primer día en Pekín, sin apuro.</p>\n <p class=\"transport\">🚕 hotel ⇄ Templo del Cielo ≈ 6 km · 20 min.</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 18, "fecha": "jue 18 mar", "m": 3, "d": 18, "html": "<div>\n <h3>🏯 Tiananmen, Ciudad Prohibida y colina de Jingshan con guía</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p><b>Con guía (⏳ a contratar).</b> <b>Plaza de Tiananmen</b> (control de pasaporte y reserva previa) → cruzar a la <b>Ciudad Prohibida</b> por la Puerta del Mediodía → eje central y, a un costado, los patios del <b>Palacio de la Longevidad Tranquila</b> (menos gente) → salida norte y subida corta a la <b>colina de Jingshan</b> para la foto de los techos dorados.</p><p>Son ≈ 3 h dentro del palacio, todo llano pero largo (≈ 2 km de punta a punta). La entrada es nominativa, con pasaporte, y se libera <b>7 días antes</b>: la saca el guía.</p>\n <p class=\"transport\">🚶 desde Wangfujing: 15–20 min a pie o 10 min en auto hasta el ingreso.</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 19, "fecha": "vie 19 mar", "m": 3, "d": 19, "html": "<div>\n <h3>🧱 Gran Muralla en Mutianyu con guía y chofer</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p><b>Con guía y chofer (⏳ a contratar).</b> Salida 08:00, 73 km al noreste. <b>Mutianyu</b> y no Badaling: mismo paisaje, mucha menos gente. Se sube en <b>telesilla o cabina</b> y se camina entre las torres 6 y 14, con tramos casi llanos y otros de escalones altos: cada uno llega hasta donde quiere.</p><p>Bajada en telesilla (o en tobogán, opcional). Almuerzo al pie y vuelta a Pekín a media tarde. Viernes y no fin de semana, a propósito.</p>\n <p class=\"transport\">🚐 Pekín ⇄ Mutianyu <b>≈ 73 km · 1 h 30</b> por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 20, "fecha": "sáb 20 mar", "m": 3, "d": 20, "html": "<div>\n <h3>☕ Día de descanso · Templo de los Lamas y lago Houhai (opcional)</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p><b>Descanso después de la Muralla.</b> Opcional y corto: <b>Templo de los Lamas (Yonghegong)</b>, el templo tibetano más importante fuera del Tíbet, con un Buda de 18 m tallado en un solo tronco.</p><p>A la tardecita, vuelta al <b>lago Houhai</b> y las torres del Tambor y de la Campana.</p>\n <p class=\"transport\">🚇 opcional: metro línea 2/5 hasta Yonghegong · 20 min.</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 21, "fecha": "dom 21 mar", "m": 3, "d": 21, "html": "<div>\n <h3>🏞 Palacio de Verano y hutongs con guía</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p><b>Con guía (⏳ a contratar).</b> Mañana en el <b>Palacio de Verano</b>: el lago Kunming, el <b>Corredor Largo</b> (728 m pintados) y el Barco de Mármol. Se puede cruzar el lago en lancha para caminar menos.</p><p>Tarde: <b>hutongs</b> de la zona de las torres en <b>rickshaw</b>, con visita a una casa de patio.</p>\n <p class=\"transport\">🚐 hotel ⇄ Palacio de Verano <b>≈ 20 km · 45 min</b> por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 22, "fecha": "lun 22 mar", "m": 3, "d": 22, "html": "<div>\n <h3>🎨 Día de reserva · distrito 798 o compras · valijas</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Pekín</span></p>\n <p><b>Día de reserva.</b> Lunes: la Ciudad Prohibida y casi todos los museos cierran. Si quedó algo pendiente por el clima, entra hoy. Si no: <b>distrito de arte 798</b> (fábricas de los años 50 convertidas en galerías) o compras.</p><p>Tarde: valijas. Mañana, tren bala a Shanghái.</p>\n <p class=\"transport\">🚕 opcional: hotel ⇄ 798 ≈ 15 km · 35 min.</p>\n <p class=\"hotel\">🏨 <strong>Pekín:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: Wangfujing / Dongcheng, a pie de la Ciudad Prohibida · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Beijing%2C%20China&startDate=2027-03-16&endDate=2027-03-23&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 23, "fecha": "mar 23 mar", "m": 3, "d": 23, "html": "<div>\n <h3>🚄 Pekín → Shanghái en tren bala · el Bund de noche</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Shanghái</span></p>\n <p>Tren de media mañana de <b>Pekín Sur</b> a <b>Shanghái Hongqiao</b>: 1.318 km en ≈ 4 h 30, la línea de alta velocidad más transitada del mundo. Clase Business o Primera.</p><p>Traslado al hotel (≈ 40 min). Al anochecer, el <b>Bund</b>: los bancos de los años 20 de un lado y los rascacielos de Pudong iluminados del otro.</p>\n <p class=\"transport\">🚄 Pekín Sur → Shanghái Hongqiao · <b>1.318 km · ≈ 4 h 30</b> (+ 30 min hotel → estación y 40 min estación → hotel).</p>\n <p class=\"hotel\">🏨 <strong>Shanghái:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: el Bund o Plaza del Pueblo / Jing'an (metro y caminata al río) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Shanghai%2C%20China&startDate=2027-03-23&endDate=2027-03-29&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 24, "fecha": "mié 24 mar", "m": 3, "d": 24, "html": "<div>\n <h3>☕ Día tranquilo · Concesión Francesa y Xintiandi</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Shanghái</span></p>\n <p><b>Día libre.</b> Paseo sin horario por la <b>Concesión Francesa</b>: la calle <b>Wukang</b> (plátanos, casas de los años 30, el edificio Normandie) y cafés.</p><p>Almuerzo o cena en <b>Xintiandi</b>, casas shikumen recicladas.</p>\n <p class=\"transport\">🚇 metro líneas 10/11 · 15–20 min.</p>\n <p class=\"hotel\">🏨 <strong>Shanghái:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: el Bund o Plaza del Pueblo / Jing'an (metro y caminata al río) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Shanghai%2C%20China&startDate=2027-03-23&endDate=2027-03-29&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 25, "fecha": "jue 25 mar", "m": 3, "d": 25, "html": "<div>\n <h3>🏙 Shanghái clásica con guía: Jardín Yu, ciudad vieja, Bund y Nanjing Road</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Shanghái</span></p>\n <p><b>Con guía (⏳ a contratar).</b> <b>Jardín Yu</b> (1559; rocallas, estanques y pabellones) y el bazar de la <b>ciudad vieja</b> → casa de té del Lago en el Puente Zigzag → el <b>Bund</b> de día, con las historias de cada edificio → <b>Nanjing Road</b> peatonal.</p><p>Tarde libre. Opcional a la noche: crucero de 50 min por el río Huangpu.</p>\n <p class=\"transport\">🚶 del Bund al Jardín Yu, 15 min a pie · resto en metro o DiDi.</p>\n <p class=\"hotel\">🏨 <strong>Shanghái:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: el Bund o Plaza del Pueblo / Jing'an (metro y caminata al río) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Shanghai%2C%20China&startDate=2027-03-23&endDate=2027-03-29&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 26, "fecha": "vie 26 mar", "m": 3, "d": 26, "html": "<div>\n <h3>🌿 Suzhou en el día con guía: Jardín del Administrador Humilde y calle Pingjiang</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Shanghái</span></p>\n <p><b>Con guía (⏳ a contratar).</b> Tren bala a <b>Suzhou</b>, ≈ 30 min. <b>Jardín del Administrador Humilde</b>, el más grande de los jardines clásicos (Patrimonio de la Humanidad) → <b>Museo de Suzhou</b>, de I. M. Pei, al lado → almuerzo → <b>calle Pingjiang</b>, a lo largo de un canal, a pie o en bote.</p><p>Vuelta a Shanghái a media tarde.</p>\n <p class=\"transport\">🚄 Shanghái ⇄ Suzhou · <b>≈ 84 km · 30 min</b> por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Shanghái:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: el Bund o Plaza del Pueblo / Jing'an (metro y caminata al río) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Shanghai%2C%20China&startDate=2027-03-23&endDate=2027-03-29&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 27, "fecha": "sáb 27 mar", "m": 3, "d": 27, "html": "<div>\n <h3>🌆 Pudong: Torre de Shanghái y Lujiazui · Museo de Shanghái</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Shanghái</span></p>\n <p>Mañana: <b>Museo de Shanghái</b> (bronces, cerámica y pintura; elegir una sola sede, Plaza del Pueblo o la nueva de Pudong).</p><p>Tarde: cruzar a <b>Pudong</b>. <b>Torre de Shanghái</b>, 632 m, mirador en el piso 118: subir una hora antes del atardecer para ver la ciudad de día y encendida.</p>\n <p class=\"transport\">🚇 metro línea 2 hasta Lujiazui · 15 min.</p>\n <p class=\"hotel\">🏨 <strong>Shanghái:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: el Bund o Plaza del Pueblo / Jing'an (metro y caminata al río) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Shanghai%2C%20China&startDate=2027-03-23&endDate=2027-03-29&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 28, "fecha": "dom 28 mar", "m": 3, "d": 28, "html": "<div>\n <h3>🛶 Zhujiajiao (opcional) o día libre · valijas</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Shanghái</span></p>\n <p><b>Último día en China, de reserva.</b> Opcional: <b>Zhujiajiao</b>, pueblo de canales a 1 h (puentes de piedra, botes a remo). Domingo: ir temprano.</p><p>Tarde: valijas y check-in online del vuelo. Gastar o guardar el saldo de Alipay.</p>\n <p class=\"transport\">🚇 opcional: metro línea 17 o auto · ≈ 50 km · 1 h por tramo.</p>\n <p class=\"hotel\">🏨 <strong>Shanghái:</strong> ⏳ sin reservar — lo cotiza la agencia · zona pedida: el Bund o Plaza del Pueblo / Jing'an (metro y caminata al río) · 2 habitaciones (2 + 1 adultos), 4★ o 5★ · <a href=\"https://www.orbitz.com/Hotel-Search?destination=Shanghai%2C%20China&startDate=2027-03-23&endDate=2027-03-29&rooms=2&adults=2%2C1&sort=RECOMMENDED&star=40%2C50\" target=\"_blank\" rel=\"noopener\">🔎 precios de referencia en Orbitz</a>.</p>\n</div>"}, {"n": 29, "fecha": "lun 29 mar", "m": 3, "d": 29, "html": "<div>\n <h3>✈ Shanghái → Japón · fin del tramo China</h3>\n <p><strong>Dormir:</strong> <span class=\"overnight-text\">Japón (vuelo desde Shanghái)</span></p>\n <p><b>Fecha fijada por Néstor: lunes 29 de marzo.</b> Vuelo de Shanghái a Japón; la ciudad de llegada (Tokio u Osaka) se define en el chat de Japón. Hay directos todos los días: ≈ 3 h a Tokio, ≈ 2 h 15 a Osaka (horarios y precios: a verificar).</p><p>Salida de China con el mismo pasaporte argentino de la entrada. Es el día 28 del conteo; el tope legal era el 31.</p>\n <p class=\"transport\">🚐 hotel → aeropuerto de Pudong (PVG) <b>≈ 45 km · 1 h</b> · ✈ a Japón.</p>\n \n</div>"}];
-function pad(x){return (x<10?'0':'')+x}
-(function(){try{var el=document.getElementById('voy-avance');var st=new Date(2027,2,1),n=new Date(),d0=new Date(n.getFullYear(),n.getMonth(),n.getDate());var day=Math.floor((d0-st)/86400000)+1;el.textContent=day<1?'Proy 29 días':(day>29?'Viaje completado · 29/29 días (100 %)':'Avance '+day+'/29 días ('+(day/29*100).toFixed(1)+' %)');}catch(x){}})();
-var hoy = new Date();
-var start = new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate());
-if (start < new Date(2027,2,1)) { start = new Date(2027, 2, 1); }
-var end = new Date(start.getTime() + 7*86400000);
-var cont = document.getElementById('dias');
-var WXQ=[];
-var WXC={"Guangzhou": [23.13, 113.26], "Yangshuo": [24.78, 110.5], "Chengdu": [30.57, 104.07], "Xi'an": [34.27, 108.95], "Pekín": [39.9, 116.41], "Beijing": [39.9, 116.41], "Shanghái": [31.23, 121.47], "Shanghai": [31.23, 121.47]};
-function WXW(c){var m={0:'despejado',1:'mayormente despejado',2:'parcialmente nublado',3:'nublado',45:'niebla',48:'niebla',51:'llovizna',53:'llovizna',55:'llovizna',61:'lluvia ligera',63:'lluvia',65:'lluvia fuerte',71:'nieve',73:'nieve',75:'nieve',80:'chubascos',81:'chubascos',82:'chubascos fuertes',95:'tormenta',96:'tormenta',99:'tormenta'};return m[c]||'—';}
-function WXRUN(){
-  WXQ.forEach(function(q){
-    var ot=q.el.querySelector('.overnight-text'); if(!ot) return;
-    var city=(ot.textContent||'').trim().split('(')[0].trim();
-    var co=WXC[city]; if(!co) return;
-    var n=q.f, d=n.getFullYear()+'-'+((n.getMonth()<9?'0':'')+(n.getMonth()+1))+'-'+((n.getDate()<10?'0':'')+n.getDate());
-    var chip=document.createElement('div');
-    chip.style.cssText='background:#eef7ff;border:1px solid #bcd7ee;border-radius:8px;padding:6px 10px;margin:6px 0 8px;font-size:13.5px;font-weight:600';
-    chip.textContent='Pronóstico '+city+' …';
-    var head=q.el.querySelector('.day-head');
-    if(head&&head.nextSibling){q.el.insertBefore(chip,head.nextSibling);}else{q.el.appendChild(chip);}
-    fetch('https://api.open-meteo.com/v1/forecast?latitude='+co[0]+'&longitude='+co[1]+'&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max&start_date='+d+'&end_date='+d+'&timezone=auto')
-     .then(function(r){return r.json();})
-     .then(function(j){var dd=j.daily;if(!dd||!dd.time||!dd.time.length){chip.style.display='none';return;}
-       chip.textContent='🌤 '+city+': '+WXW(dd.weather_code[0])+' · '+Math.round(dd.temperature_2m_max[0])+'°/'+Math.round(dd.temperature_2m_min[0])+'° · lluvia '+(dd.precipitation_probability_max[0]!=null?dd.precipitation_probability_max[0]:'—')+'% · viento '+Math.round(dd.wind_speed_10m_max[0])+' km/h';})
-     .catch(function(){chip.style.display='none';});
-  });
-}
-var shown = 0;
-DAYS.forEach(function(d){
-  var f = new Date(2027, d.m-1, d.d);
-  if (f >= start && f <= end) {
-    var esHoy = (f.getTime() === new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()).getTime());
-    var el = document.createElement('article');
-    el.className = 'day-card' + (esHoy ? ' hoy' : '');
-    el.innerHTML = '<div class="day-head"><span class="n">Día ' + d.n + '</span><span class="f">' + d.fecha + '</span>' + (esHoy ? ' <span class="badge-hoy">HOY</span>' : '') + '</div>' + d.html;
-    cont.appendChild(el);
-    shown++;
-    try{WXQ.push({el:el,f:f});}catch(x){}
-  }
-});
-try{WXRUN();}catch(x){}
-document.getElementById('rango').textContent = shown > 0 ? 'Mostrando ' + shown + ' días desde el ' + pad(start.getDate()) + '/' + pad(start.getMonth()+1) + '/2027' : '';
-if (shown === 0) document.getElementById('vacio').style.display = 'block';
+(function(){var en=false;try{en=localStorage.getItem('eurLang')==='en'}catch(e){}
+function go(){document.body.classList.toggle('lang-en',en);var start=new Date(2027,2,1),now=new Date(),d0=new Date(now.getFullYear(),now.getMonth(),now.getDate());var day=Math.floor((d0-start)/86400000)+1;
+var first=day<1?1:day,last=Math.min(29,first+6);var els=document.querySelectorAll('.d7');for(var i=0;i<els.length;i++){var d=+els[i].getAttribute('data-d');els[i].classList.toggle('on',day<=29&&d>=first&&d<=last);}
+var av=document.getElementById('voy-avance'),r=document.getElementById('rango'),n=document.getElementById('nota');
+if(day<1){av.textContent=en?'Planned 29 days':'Proy 29 días';r.textContent=en?'The trip has not started: showing the first 7 days (Mar 1–7, 2027).':'El viaje todavía no empezó: se muestran los primeros 7 días (1 al 7 de marzo de 2027).';}
+else if(day>29){av.textContent=en?'Trip completed · 29/29 days (100 %)':'Viaje completado · 29/29 días (100 %)';r.textContent=en?'The China leg is over.':'La etapa China terminó.';}
+else{av.textContent=(en?'Progress ':'Avance ')+day+'/29'+(en?' days (':' días (')+(day/29*100).toFixed(1)+' %)';r.textContent=(en?'Days ':'Días ')+first+'–'+last+(en?' of March 2027.':' de marzo de 2027.');}
+n.innerHTML=en?'<strong>Nothing is booked yet.</strong> All nine hotels are chosen; trains and flights are not bought.':'<strong>Todavía no hay nada reservado.</strong> Los nueve hoteles están elegidos; trenes y vuelos, sin comprar.';}
+document.getElementById('lg').onclick=function(e){e.preventDefault();en=!en;try{localStorage.setItem('eurLang',en?'en':'es')}catch(x){}go();};go();})();
 </script>
-</body>
-</html>
+</body></html>
